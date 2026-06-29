@@ -1,0 +1,148 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.searchWrap {
+  background: $color-bg-card;
+  padding: $spacing-md $page-padding;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.searchBar {
+  display: flex;
+  align-items: center;
+  background: $color-bg-page;
+  border-radius: $radius-button;
+  padding: $spacing-sm $spacing-md;
+}
+
+.searchIcon {
+  font-size: $font-size-lg;
+  margin-right: $spacing-sm;
+}
+
+.searchPlaceholder {
+  font-size: $font-size-md;
+  color: $color-text-tertiary;
+}
+
+.searchInput {
+  flex: 1;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  height: 64rpx;
+  line-height: 64rpx;
+}
+
+.categories {
+  display: flex;
+  padding: $spacing-sm $page-padding;
+  gap: $spacing-sm;
+  background: $color-bg-card;
+}
+
+.catItem {
+  padding: $spacing-xs $spacing-md;
+  border-radius: $radius-button;
+  background: $color-bg-page;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  white-space: nowrap;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+  }
+}
+
+.catItemActive {
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.goodsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: $spacing-md $page-padding;
+  justify-content: space-between;
+}
+
+.goodsCard {
+  width: 48.5%;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  overflow: hidden;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-sm;
+
+  &:active {
+    opacity: 0.95;
+  }
+}
+
+.goodsImage {
+  width: 100%;
+  height: 340rpx;
+}
+
+.goodsInfo {
+  padding: $spacing-sm $spacing-md;
+}
+
+.goodsName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.goodsBrand {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.goodsBottom {
+  display: flex;
+  align-items: baseline;
+  margin-top: $spacing-sm;
+  padding: 0 $spacing-md $spacing-md;
+}
+
+.price {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.priceSymbol {
+  font-size: $font-size-sm;
+}
+
+.priceOriginal {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  text-decoration: line-through;
+  margin-left: $spacing-xs;
+}
+
+/* 空状态 */
+.emptyPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 200rpx 0;
+}
+.emptyIcon {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+.emptyText {
+  font-size: 28rpx;
+  color: $color-text-tertiary;
+}

@@ -1,0 +1,161 @@
+@use '@/styles/variables.scss' as *;
+
+/* 购物车 */
+.page {
+  background: $color-bg-page;
+  min-height: 100vh;
+  padding-bottom: 140rpx;
+}
+
+.cartList {
+  padding: 0 $page-padding;
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  background: $color-bg-card;
+  margin-top: $spacing-md;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.checkWrap {
+  margin-right: $spacing-md;
+  flex-shrink: 0;
+}
+.checkIcon {
+  font-size: 36rpx;
+}
+
+.itemImg {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: $radius-sm;
+  flex-shrink: 0;
+}
+
+.itemInfo {
+  flex: 1;
+  margin-left: $spacing-md;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 140rpx;
+}
+
+.itemName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.itemPrice {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.itemBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.qtyControl {
+  display: flex;
+  align-items: center;
+}
+
+.qtyBtn {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: 50%;
+  border: 2rpx solid #E0E0E0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  color: $color-text-secondary;
+}
+
+.qtyNum {
+  width: 60rpx;
+  text-align: center;
+  font-size: 28rpx;
+  font-weight: $font-weight-semibold;
+}
+
+.deleteBtn {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  padding: 8rpx 16rpx;
+}
+
+/* 空状态 */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 200rpx 0;
+}
+.emptyIcon { font-size: 80rpx; margin-bottom: 24rpx; }
+.emptyText { font-size: $font-size-md; color: $color-text-tertiary; }
+.emptyTip { font-size: $font-size-xs; color: $color-text-disabled; margin-top: 12rpx; }
+
+/* 底部结算栏 */
+.bottomBar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: $color-bg-card;
+  display: flex;
+  align-items: center;
+  padding: $spacing-md $page-padding;
+  box-shadow: 0 -2rpx 12rpx rgba(0,0,0,0.04);
+}
+
+.bottomLeft {
+  display: flex;
+  align-items: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  flex-shrink: 0;
+}
+.bottomLeft .checkIcon {
+  margin-right: 8rpx;
+  font-size: 30rpx;
+}
+
+.bottomCenter {
+  flex: 1;
+  text-align: right;
+  padding-right: $spacing-md;
+}
+.totalLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+.totalPrice {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-price;
+}
+
+.bottomRight {
+  flex-shrink: 0;
+}
+.checkoutBtn {
+  display: block;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  color: $color-text-white;
+  padding: 18rpx 48rpx;
+  border-radius: $radius-button;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="48" height="48">
+  <!-- 主爪垫 -->
+  <ellipse cx="50" cy="62" rx="22" ry="18" fill="#409eff"/>
+  <!-- 左爪趾 -->
+  <ellipse cx="28" cy="35" rx="12" ry="14" fill="#409eff" transform="rotate(-15, 28, 35)"/>
+  <!-- 中左爪趾 -->
+  <ellipse cx="42" cy="28" rx="12" ry="14" fill="#409eff" transform="rotate(-5, 42, 28)"/>
+  <!-- 中右爪趾 -->
+  <ellipse cx="58" cy="28" rx="12" ry="14" fill="#409eff" transform="rotate(5, 58, 28)"/>
+  <!-- 右爪趾 -->
+  <ellipse cx="72" cy="35" rx="12" ry="14" fill="#409eff" transform="rotate(15, 72, 35)"/>
+</svg>

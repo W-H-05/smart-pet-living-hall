@@ -1,0 +1,59 @@
+@use '@/styles/variables.scss' as *;
+
+.navBar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  /* 允许点击穿透到下层页面，避免 NavBar 容器拦截事件 */
+  pointer-events: none;
+}
+
+.solid {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: $shadow-card;
+}
+
+.transparent {
+  background: transparent;
+}
+
+.navBarContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 0 $spacing-lg;
+  /* 恢复内容区的点击响应（标题栏、返回按钮） */
+  pointer-events: auto;
+}
+
+.backBtn {
+  position: absolute;
+  left: $spacing-sm;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 64rpx;
+  height: 64rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.6;
+  }
+}
+
+.backIcon {
+  font-size: 48rpx;
+  color: $color-text-white;
+  font-weight: $font-weight-bold;
+}
+
+.title {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  text-shadow: 0 1rpx 2rpx rgba(0, 0, 0, 0.1);
+}

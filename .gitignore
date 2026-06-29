@@ -1,0 +1,83 @@
+# =============================================================================
+# 黑马智能宠物生活馆 - .gitignore
+# 提交范围：admin-web / backend / pet-miniapp / storage + 根目录 README.md / .gitignore
+# =============================================================================
+
+# -------------------- 根目录非提交文件 / 目录 --------------------
+# 仅提交四个业务目录，其余根目录文件全部忽略
+database.db
+backend.zip
+新建文本文档.txt
+.pai/
+/docs/
+
+# -------------------- 敏感配置文件（含 API Key / 密钥）--------------------
+# 后端真实配置，含 DashScope API Key 与 JWT secret，禁止提交
+# 请复制 application.yml.example 为 application.yml 并填入自己的配置
+backend/src/main/resources/application.yml
+backend/src/main/resources/application-local.yml
+backend/src/main/resources/application-prod.yml
+
+# 小程序真实配置（如含个人 appid 可自行取消注释）
+# pet-miniapp/project.config.json
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# -------------------- Java / Maven 后端构建产物 --------------------
+backend/target/
+backend/build/
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+*.iml
+
+# -------------------- Node.js 前端依赖与构建产物 --------------------
+**/node_modules/
+admin-web/dist/
+admin-web/dist-ssr/
+admin-web/.vite/
+admin-web/stats.html
+pet-miniapp/dist/
+pet-miniapp/.taro-cache/
+pet-miniapp/.cache/
+
+# -------------------- 日志文件 --------------------
+*.log
+logs/
+backend/logs/
+admin-web/logs/
+
+# -------------------- IDE / 编辑器 --------------------
+.idea/
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# -------------------- 操作系统文件 --------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# -------------------- 临时文件与备份 --------------------
+*.tmp
+*.bak
+*.backup
+*.zip
+*.rar
+*.7z
+
+# -------------------- 微信开发者工具缓存 --------------------
+pet-miniapp/.swc/
+pet-miniapp/.cache/
+
+# -------------------- Maven Wrapper（如已生成可保留，按需调整）--------------------
+.mvn/wrapper/maven-wrapper.jar

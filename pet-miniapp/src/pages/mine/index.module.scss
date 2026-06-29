@@ -1,0 +1,361 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  background: $color-bg-page;
+  padding-bottom: $spacing-xl;
+}
+
+.header {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  padding: $spacing-xl $page-padding 64rpx;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '🐾';
+    position: absolute;
+    right: -10rpx;
+    top: -10rpx;
+    font-size: 100rpx;
+    opacity: 0.12;
+    pointer-events: none;
+  }
+
+  &::after {
+    content: '🐾';
+    position: absolute;
+    left: 20rpx;
+    bottom: 10rpx;
+    font-size: 60rpx;
+    opacity: 0.08;
+    pointer-events: none;
+  }
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: $radius-round;
+  border: 4rpx solid rgba(255, 255, 255, 0.5);
+  flex-shrink: 0;
+}
+
+.avatarWrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 120rpx;
+  height: 120rpx;
+}
+
+.avatarEditBadge {
+  position: absolute;
+  right: -6rpx;
+  bottom: -6rpx;
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: $radius-round;
+  background: $color-text-white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.15);
+  border: 2rpx solid $color-bg-card;
+}
+
+.avatarEditIcon {
+  font-size: 22rpx;
+}
+
+.avatarPlaceholder {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: $radius-round;
+  border: 4rpx solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarIcon {
+  font-size: 56rpx;
+}
+
+.logoutBtn {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.85);
+  padding: $spacing-xs $spacing-md;
+  border: 1rpx solid rgba(255, 255, 255, 0.4);
+  border-radius: $radius-button;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.userInfo {
+  margin-left: $spacing-md;
+  flex: 1;
+}
+
+.nickname {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.level {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.25);
+  color: $color-text-white;
+  font-size: $font-size-xs;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-xs;
+  margin-top: $spacing-xs;
+  font-weight: $font-weight-medium;
+}
+
+.stats {
+  display: flex;
+  margin-top: $spacing-xl;
+  gap: $spacing-sm;
+}
+
+.statItem {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(10rpx);
+}
+
+.statLabel {
+  font-size: $font-size-xs;
+  color: rgba(255, 255, 255, 0.8);
+  order: 1;
+  margin-top: 4rpx;
+}
+
+.statValueWrap {
+  display: flex;
+  align-items: center;
+  order: 2;
+}
+
+.statValue {
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.statIcon {
+  font-size: 24rpx;
+  margin-left: 6rpx;
+}
+
+.menuSection {
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  margin: $spacing-md $page-padding;
+  overflow: hidden;
+}
+
+.menuTitle {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  padding: $spacing-md $spacing-lg;
+  padding-bottom: $spacing-xs;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $spacing-lg;
+  transition: all $transition-base;
+
+  &:active {
+    background: $color-bg-hover;
+  }
+
+  &:not(:last-child) {
+    border-bottom: 1rpx solid $color-divider;
+  }
+}
+
+.menuItemHover {
+  background: $color-bg-hover;
+}
+
+.menuLeft {
+  display: flex;
+  align-items: center;
+}
+
+.menuIcon {
+  font-size: 36rpx;
+  margin-right: $spacing-md;
+  width: 48rpx;
+  text-align: center;
+}
+
+.menuName {
+  font-size: $font-size-md;
+  color: $color-text-primary;
+}
+
+.menuArrow {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.menuBadge {
+  background: $color-error;
+  color: $color-text-white;
+  font-size: $font-size-xs;
+  padding: 2rpx 12rpx;
+  border-radius: $radius-round;
+  margin-right: $spacing-sm;
+}
+
+/* 昵称行 */
+.nameRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.editBtn {
+  font-size: $font-size-xs;
+  color: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.25);
+  padding: 2rpx 14rpx;
+  border-radius: $radius-round;
+  border: 1rpx solid rgba(255, 255, 255, 0.5);
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+/* 编辑弹窗 */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialog {
+  width: 600rpx;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-xl $spacing-lg $spacing-lg;
+}
+
+.dialogTitle {
+  display: block;
+  text-align: center;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-lg;
+}
+
+.formItem {
+  margin-bottom: $spacing-lg;
+}
+
+.formLabel {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-bottom: $spacing-xs;
+}
+
+.formInput {
+  width: 100%;
+  height: 72rpx;
+  border: 1rpx solid $color-divider;
+  border-radius: $radius-sm;
+  padding: 0 $spacing-md;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  box-sizing: border-box;
+}
+
+.genderRow {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.genderTag {
+  flex: 1;
+  height: 72rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1rpx solid $color-divider;
+  border-radius: $radius-sm;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.genderTagActive {
+  border-color: $color-primary;
+  color: $color-primary;
+  background: rgba(74, 144, 226, 0.08);
+}
+
+.dialogBtns {
+  display: flex;
+  gap: $spacing-md;
+  margin-top: $spacing-lg;
+}
+
+.dialogBtnCancel,
+.dialogBtnConfirm {
+  flex: 1;
+  text-align: center;
+  padding: $spacing-md 0;
+  border-radius: $radius-button;
+  font-size: $font-size-md;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.dialogBtnCancel {
+  background: $color-bg-hover;
+  color: $color-text-secondary;
+}
+
+.dialogBtnConfirm {
+  background: $color-primary;
+  color: $color-text-white;
+}
